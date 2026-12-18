@@ -1,5 +1,13 @@
 # Digital Subscriptions Manager API
 
+> **Live demo:** <https://momen-demo-subscriptions.vercel.app>
+>
+> Demo login - Email: `demo@demo.com` | Password: `Demo1234!`
+>
+> Seeded with realistic data so every page has something to show.
+
+
+
 A Django REST API for tracking digital subscriptions: price, billing cycle (monthly or yearly), category and next payment date, with payment history and invoice PDFs.
 
 ## What is in the code
